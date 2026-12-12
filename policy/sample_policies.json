@@ -1,0 +1,8 @@
+{
+  "_comment": "SIMULATED policy statements, hand-written to demo the analyzer. Not exported from a tenancy.",
+  "statements": [
+    "allow group app-readers to inspect instances in compartment app-prod",
+    "allow group app-readers to read buckets in compartment app-prod",
+    "allow dynamic-group ci-runners to use instances in compartment app-prod where request.principal.type = 'instance'"
+  ]
+}
