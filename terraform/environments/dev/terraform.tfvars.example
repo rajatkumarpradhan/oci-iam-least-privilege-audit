@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and fill with your own values. terraform.tfvars is gitignored.
+tenancy_ocid            = "ocid1.tenancy.oc1..exampleplaceholder"
+region                  = "ap-mumbai-1"
+policy_compartment_ocid = "ocid1.compartment.oc1..exampleplaceholder"
+target_compartment_name = "app-prod"
+group_name              = "app-readers"
